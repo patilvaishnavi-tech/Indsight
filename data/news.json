@@ -1,18 +1,8 @@
 {
-  "generated_at": "2026-12-02T03:15:19.156728+05:30",
+  "generated_at": "2026-12-02T13:38:52.484727+05:30",
   "generated_str": "02 Dec 2026",
   "sections": {
     "anews": [
-      {
-        "headline": "Kia launches Syros EV from ₹13.49 lakh with up to 526 km range - ET Auto",
-        "summary": [
-          "Kia launches Syros EV from ₹13.49 lakh with up to 526 km range - ET Auto"
-        ],
-        "source": "ET Auto",
-        "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxPdzRrYll1cjllR0gyYlZpOWNVYXFudEhBWTB5dU96Y04yVzVoNnZYbV9TdEg1eG5PU0lGWVlCVndIeERXbEJSUlFHSEJQajBBcG10TDB6Mk5OdThxYmxFODFXakxYN0tEZVVwZmEweGxsSnkwRTlxTjNWM2xYWlA2RmMyWEJiNUZ4SFRBLUZaZnZSaGFtSnJjQ2dzY0dYa19VZDNTX0x2X1dmdllsM2tkMVg0LUw4NUxRWkFzaWNZanE5Zk13VGJBclNMZWJud1RZdzRfOUkxUXVzUFHSAdYBQVVfeXFMTXdOOUdka1A4RVR3OW5kSkc5UmRNSGZLVm1xVXJmQ1VHbUdZU0V0SFNvMFptVXlDMDBsQUVtTXh1cjZ1ak93RHgwZDNOcU5MZlRVVVRvY1BvUmw2RWx0eDM5RjN0U1Z2MmVlbVZUWkhTdDk4SVo2cHlscGpXLXZLSTM4T3MwWVhiY1RGbVQ0b090ZGdDNGhleEU0MmlUZDY5SWtsS1BWYUpETEUyQXVZQzJGZk1nYXpQbWZoVTBMRml2UGszdEhQTld2dWQ3X1lBcVp5cC1vdw?oc=5",
-        "published": "19 Nov 2026",
-        "stale": false
-      },
       {
         "headline": "BMW Group’s Mini targets nearly 100% growth in India this year; brand enters EV space with Cooper SE - ET Auto",
         "summary": [
@@ -21,6 +11,16 @@
         "source": "ET Auto",
         "url": "https://news.google.com/rss/articles/CBMiggJBVV95cUxNNnBGbDhpQmRDREJsOC1IRy1pTEU5bTRtU1ZmVF9DdHRmWGtxeWlMdWZONVhreGRQSkdaVTlkWXZzVWdMN3Y3QWdTNlZHb3h1aHBTYnhzdmZOcFc4UmMzUWdjeklFbjBHSXFndXF0c1ViSV84NUhuVzN6ZFZGUTJBZnU1YmZJU2hfdzkxZzhTTzQ4SWZ1Z1dfX2NLY3M2ZEh2LXRmV2k4dllVM0lOMGtUeTMtWUNhaDNNLVFsUzlSbjFaOUkwOUpaM05ld3JnZ3dOdXRlTmk4SjdZMGZocS1UMHdLS0FZNFZlRDEwOG15aVlHZzZHNl9Kb0JneVhDNWY4TmfSAYcCQVVfeXFMTmhnWDQ5SmVnaUYycUEwUVh5TkdDZlAzM0ZGQThpYkU4YWJSNHl4VFJncjJjWTVBa3VPa2sxcmduR3F2UDROVGdxVl9oYzlTTW9YRWF2cnM4cVUwTEczSmdhdURTNy1nejZjTE9aY05ON3VMNWI3YjZrLUJoSUo1U0RJaTFtSEtDTXJRc2NRR3d5d2J2S2w5TGRvbXJQc2VQdTFPNFVpc2hydkpnaGltdUxnYk9IeTU1VUN2MkxGalJDczI1ZXQ0a3VPNWFzWjhwYzZuZ3RQVVYyMEdwVk1zVHZaZVhBM2JtZDBuM2dicWRVNkplN1lxX3NibHpvLWZtd0w1TjY5Q2c?oc=5",
         "published": "28 Nov 2026",
+        "stale": false
+      },
+      {
+        "headline": "Kia launches Syros EV from ₹13.49 lakh with up to 526 km range - ET Auto",
+        "summary": [
+          "Kia launches Syros EV from ₹13.49 lakh with up to 526 km range - ET Auto"
+        ],
+        "source": "ET Auto",
+        "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxPdzRrYll1cjllR0gyYlZpOWNVYXFudEhBWTB5dU96Y04yVzVoNnZYbV9TdEg1eG5PU0lGWVlCVndIeERXbEJSUlFHSEJQajBBcG10TDB6Mk5OdThxYmxFODFXakxYN0tEZVVwZmEweGxsSnkwRTlxTjNWM2xYWlA2RmMyWEJiNUZ4SFRBLUZaZnZSaGFtSnJjQ2dzY0dYa19VZDNTX0x2X1dmdllsM2tkMVg0LUw4NUxRWkFzaWNZanE5Zk13VGJBclNMZWJud1RZdzRfOUkxUXVzUFHSAdYBQVVfeXFMTXdOOUdka1A4RVR3OW5kSkc5UmRNSGZLVm1xVXJmQ1VHbUdZU0V0SFNvMFptVXlDMDBsQUVtTXh1cjZ1ak93RHgwZDNOcU5MZlRVVVRvY1BvUmw2RWx0eDM5RjN0U1Z2MmVlbVZUWkhTdDk4SVo2cHlscGpXLXZLSTM4T3MwWVhiY1RGbVQ0b090ZGdDNGhleEU0MmlUZDY5SWtsS1BWYUpETEUyQXVZQzJGZk1nYXpQbWZoVTBMRml2UGszdEhQTld2dWQ3X1lBcVp5cC1vdw?oc=5",
+        "published": "19 Nov 2026",
         "stale": false
       },
       {
@@ -34,22 +34,22 @@
         "stale": false
       },
       {
-        "headline": "GCC to set up EV charging stations in 15 key city areas soon - ET Auto",
-        "summary": [
-          "GCC to set up EV charging stations in 15 key city areas soon - ET Auto"
-        ],
-        "source": "ET Auto",
-        "url": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxPTmd3ZjhNSGxMVjVoWjJGdVktN014bXoxNDN0QTVPYzlBaEhqUDFPRXZJV3lMeUlzWXM0LWstczlzMHQzalFHN3pUSE9PLW9QbVBzU1ZoZGRYLUdseDdiSlBJZUVWaEw1SHVOOEhOQ3JrRHFhMmtSNkh6dzV1aWtjZHpUa0lnQndXVGg5Q21OWlR3bG9QN3lhOGxXMkNDM0wxLUVwd3R2LTExbkFreElkOWdqZk9ZOFNYTU4zTmJzOWM5WHhNZUhCUk9DaUF6dUFmd0pJd3BROHF3M05rQVFvNkwzZ2dzN2YwN0dMVdIB5wFBVV95cUxQWWt2RTVpQmJtZTl3cFRTTkpPQWprSnhJUmdjdjlkX3B4OVZuRVczbDVxd3RvQTZuejMwMXcxWWMtV2VnMnYxUnJaX2V4UVZ6aTlqNTh2TkQ1c2hfdVJqVWhqaEtnQW9FWXpJRGNYVzBvRXc0Q2JrZ3N3RGplUUVMV1BxeVFVRElZNVNwM0E2ZUlRRi03bHBaNzcwc2tVbHg4Yld3THVTem5RYWUtRkZxVUtxenVmMWtfSVpReC1QTV9OT1dtNVFCVFpzNTZCSVo1U3JrXzVvbi04ckxHUkU1T2Y1LTh1ZE0?oc=5",
-        "published": "20 Nov 2026",
-        "stale": false
-      },
-      {
         "headline": "Bajaj Auto launches Chetak electric scooter in India, priced from Rs 1 lakh - ET Auto",
         "summary": [
           "Bajaj Auto launches Chetak electric scooter in India, priced from Rs 1 lakh - ET Auto"
         ],
         "source": "ET Auto",
         "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxQQURSa0o5SDBYekJ2WExyWGw4WERMN2NkcDdGS1haV1JCLTcxaVRiU0djZzgtVjFGX0pjTUhJUzRjdXpGakdDc1I0V19MM2x1MnJDQTNUQ3VRVG5UVlZJQi1vNDlKWTBRS0tsczVhSWgybWQ2b3ItMlh5NjNGOXZ4ZVdSOWdhQW1RX3kwamd4QlRDdG1rUHp4VUVwaDQ2bEpxWXdsNm5rOUNvTFQwZjdjSjMzWG1USjc3bWdnZi00MmxpZHp4TDJOODViWUTSAccBQVVfeXFMT3dHV3RuY2JsNnFxMWt0VWRLUHM1clJiMHZmVmJKbDJfc0IwOXZVTW9OdC1zSkNuUUdvMUZBV1otVmlrTDhMeENKS1cwMnpsejFDNmRMZ09sV2JNVWNJYmczVkVEdGJOdmlnamxXcmE5N25WM2x0aExLZDBZejVSbjI2TE83bmJXMXVoS2NxbUdIeGJ1TFI5VGZaX3dvd1huT3BNRU05RVVjb3UxNHdYQ2NuM3c5Y1VWdzFOdk1vekJBc0N3U3RHcw?oc=5",
+        "published": "21 Nov 2026",
+        "stale": false
+      },
+      {
+        "headline": "Honda debuts hybrid SUV as it recalibrates EV strategy - ET Auto",
+        "summary": [
+          "Honda debuts hybrid SUV as it recalibrates EV strategy - ET Auto"
+        ],
+        "source": "ET Auto",
+        "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxOTE1uSFBjUXFXel9EakZ2NjFpckowMl9HN2JYMUpGVGtBRFExbHJfb3Q4NlFkdWx6c2x0NEJFcUVOTHdtWXlnNC1fRTk1TmNoOTJ4YU9Uam9rbksyNUdtZ1NBeGVfa2V5LVpwWUxVR2VjbHFtMldLcW5reG1LUGJuTEZ6MEhEUnN4ZWNrWDdBRnRlcDFub1NFWUdZN2lpeGdqcUFWQ1JoSVExZkNJWk5HZzBjQVQ1REZRYWstcGxiM2cwbU1hNHc0WtIBzgFBVV95cUxQckx5MWtDZk5CNEM4eTdNN3RIeEp1azFvaWowUlBNUnVJdkY2YXRON2JQTWdtSWxkNlhuWFg0ZHFnQmVxam9nQkRzWkpnWnNwTmNKWHVRVzAzX0Fla0dHaXFobU52WkZ0bXpwbllTSzRXRmZ1MlNxbG44dnllWVFGWk9QWHBNWHplNW1PSXBDb05nTDdmdno5U1BNOWg4eUFRaFBGNXRIdWxBdXhBVnhFcjQ1X1F3Ri10RGNGOXk0eEtwSHZ1cTQ4QzZETThVUQ?oc=5",
         "published": "21 Nov 2026",
         "stale": false
       }
