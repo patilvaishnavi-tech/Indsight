@@ -1,25 +1,25 @@
 {
-  "generated_at": "2026-12-03T18:15:58.130216+05:30",
-  "generated_str": "03 Dec 2026",
+  "generated_at": "2026-12-04T10:09:57.679256+05:30",
+  "generated_str": "04 Dec 2026",
   "metals": {
     "copper": {
       "name": "Copper",
       "unit": "$/t",
       "source": "COMEX (HG=F) via Yahoo",
-      "today": 12390,
+      "today": 12302,
       "prev": 12037,
-      "change_pct": 2.93,
-      "as_of": "03 Dec 2026",
+      "change_pct": 2.2,
+      "as_of": "04 Dec 2026",
       "stale": false
     },
     "aluminium": {
       "name": "Aluminium",
       "unit": "$/t",
       "source": "COMEX Aluminium (ALI=F) via Yahoo",
-      "today": 2808,
+      "today": 2862,
       "prev": 2827,
-      "change_pct": -0.67,
-      "as_of": "03 Dec 2026",
+      "change_pct": 1.24,
+      "as_of": "04 Dec 2026",
       "stale": false
     },
     "zinc": {
@@ -29,7 +29,7 @@
       "today": 106,
       "prev": 107,
       "change_pct": -0.93,
-      "as_of": "03 Dec 2026",
+      "as_of": "04 Dec 2026",
       "stale": false
     },
     "nickel": {
@@ -45,10 +45,10 @@
       "name": "Steel HRC",
       "unit": "$/t",
       "source": "COMEX HRC (HRC=F) via Yahoo",
-      "today": 1441,
+      "today": 1463,
       "prev": 1403,
-      "change_pct": 2.71,
-      "as_of": "03 Dec 2026",
+      "change_pct": 4.28,
+      "as_of": "04 Dec 2026",
       "stale": false
     },
     "lithium": {
