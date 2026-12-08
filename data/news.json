@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-08T20:14:52.642215+05:30",
-  "generated_str": "08 Dec 2026",
+  "generated_at": "2026-12-09T03:29:36.265242+05:30",
+  "generated_str": "09 Dec 2026",
   "sections": {
     "anews": [
       {
@@ -44,13 +44,13 @@
         "stale": false
       },
       {
-        "headline": "Honda begins production of first electric SUV Alpha in Rajasthan - ET Auto",
+        "headline": "Ferrari CEO admits wrong colour used for launch of Luce EV model - ET Auto",
         "summary": [
-          "Honda begins production of first electric SUV Alpha in Rajasthan - ET Auto"
+          "Ferrari CEO admits wrong colour used for launch of Luce EV model - ET Auto"
         ],
         "source": "ET Auto",
-        "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxNXy1CMl9CSkMxZDRjUFRrR0hFaVJ4QmM2Nk5BNl82OG1qZnREaldHN21BVDZCQm0tTGpUa3dOSE45dkIzNmlfRjZjSllORllCOEZiNTgySnNhWHFQM2tqd3VCQWhMWVpaeXg0N3otdVRGVF95U0o2M0t3TXlpdTh6VW5MUUUyY2huZE1aN2VXZUZXTGVkODBkcU1TNGRYd2V4dWdZMEppQlA3YjF5VGM1QUZTeFJra0JwUnUwV2x0eHpoNzdSQ1BDTkJXX0YyTGJZaTFFMFJB0gHbAUFVX3lxTE1iSkdWZWZVUGdXd1lQYnBmUzhDZWdvNUtnNmVSX0tPOFNjbWVmVGJFR1ZOTTV3RVkzRnN3bUdidEFad2tDSXFGVDhOX0VaZzB6WjZhRG5lUWlOd2JTNzVSYjZwcFZJZWlKT3ZWNUlhSlF1QjNrcWpPNW5wOElwTUlyMEJhdTRRMFdsVi1uNkdsS2lORkVfLTI0NC1nSFpWMHdFOXdHcE1RMEE4SjU3NHJtQ3R0RE9MM2ZOQTZ0UDR2TDJrV19qRlpGQWFfYUpLSE8zT2FsaTQ1NDQ2Zw?oc=5",
-        "published": "04 Dec 2026",
+        "url": "https://news.google.com/rss/articles/CBMingJBVV95cUxQa1B2UDh6YzQxQmttNHN2b29hRnhRU0ozb01tTlBmUjROLXMtc3VXd3VSSHZ3S1dGaTljODZpMkU3SmRzeVF1Yk4xbWtxV2xreTBWY3pYdm5LUlQwUmJRZnZsWmRhaWJYU1ljTm1HRWR0bzhHVEFYa1NZZDJIVFBXcXJDXzY1b2ZOUHFvTTl0cXN5RldLdWJUVk5oMHZwaUdHM2hhbTBkbHl0TFVFVnhGSVBFbGxLdmJpdjJDQ05JSHVnT1E2d2FyX3BNUUlvQXBtNGhjS1M1YVRJS0c5aEVxdDJERmJUWXl6eUZjekdhN2kwMkpmaDVhZTI2bjFEWUZWWWtaVEtLbllHZ2thRHZpclUySzZTQkdVdDcyU0V30gHbAUFVX3lxTE15bXJHNFczVm1nc3lLRHZzSFF0dFFEcDVHTXMxS1lBbk1lNjFoTEMwNWpJMS1vTTJEaEJSeFFRRGhyVDVPTDBmakRtazhSWFBuWm15X1Jxdk4zOG9FY1pHbmFWRkE4bjIzVGF4M05BOTgxaXdrLTRtdGx5c3Nsc0ZneFNpVHZjV2hNQ3dpTGtUUlcyZVVHZ2FFMEhiYlVpOVZGSkNGT1NxaVFuZHRJUm50MUxRZlRSVTdWWjdKMFIwczZLZG5oXzBjeDJIek0zMEJKNzRVbUN2QWFSNA?oc=5",
+        "published": "08 Dec 2026",
         "stale": false
       }
     ],
@@ -77,7 +77,18 @@
       }
     ],
     "inv": [],
-    "enews": [],
+    "enews": [
+      {
+        "headline": "COMMENTARY: Grid investment is the next big energy boom - Reuters",
+        "summary": [
+          "COMMENTARY: Grid investment is the next big energy boom - Reuters"
+        ],
+        "source": "Reuters",
+        "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOLVRyVzN6WDgtUEtrWHh2U2k1SHh5a0RvMjR0cXNJdlRYbE81MVlVUzhhSTBObDJBa3R3X1FXTEl5VlJaVHdnYWd2VUxPTzZJZ2g1Nll1X0ZVS1RkQzBKMy14dWJKREs1WURuVTdoUEhGR0c5MnVTODVQeEd4ZWVIYWVjNWF4RUtVUWZaRDFzckVYRVoxSjhwa2RjVXZyMEplYmNBMTBfMjVLaDdp?oc=5",
+        "published": "06 Dec 2026",
+        "stale": false
+      }
+    ],
     "sustain": [],
     "policy": [],
     "liionnews": [],
