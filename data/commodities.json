@@ -1,25 +1,25 @@
 {
-  "generated_at": "2026-12-11T09:12:01.354186+05:30",
-  "generated_str": "11 Dec 2026",
+  "generated_at": "2026-12-12T01:26:22.722615+05:30",
+  "generated_str": "12 Dec 2026",
   "metals": {
     "copper": {
       "name": "Copper",
       "unit": "$/t",
       "source": "COMEX (HG=F) via Yahoo",
-      "today": 12103,
+      "today": 12081,
       "prev": 12059,
-      "change_pct": 0.36,
-      "as_of": "11 Dec 2026",
+      "change_pct": 0.18,
+      "as_of": "12 Dec 2026",
       "stale": false
     },
     "aluminium": {
       "name": "Aluminium",
       "unit": "$/t",
       "source": "COMEX Aluminium (ALI=F) via Yahoo",
-      "today": 2743,
+      "today": 2820,
       "prev": 2847,
-      "change_pct": -3.65,
-      "as_of": "11 Dec 2026",
+      "change_pct": -0.95,
+      "as_of": "12 Dec 2026",
       "stale": false
     },
     "zinc": {
@@ -29,7 +29,7 @@
       "today": 107,
       "prev": 106,
       "change_pct": 0.94,
-      "as_of": "11 Dec 2026",
+      "as_of": "12 Dec 2026",
       "stale": false
     },
     "nickel": {
@@ -48,7 +48,7 @@
       "today": 1454,
       "prev": 1417,
       "change_pct": 2.61,
-      "as_of": "11 Dec 2026",
+      "as_of": "12 Dec 2026",
       "stale": false
     },
     "lithium": {
