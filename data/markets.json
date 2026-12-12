@@ -1,12 +1,12 @@
 {
-  "generated_at": "2026-12-12T01:26:22.722615+05:30",
+  "generated_at": "2026-12-12T09:05:27.975993+05:30",
   "generated_str": "12 Dec 2026",
   "fx": {
-    "usdinr": 92.8399,
+    "usdinr": 92.5739,
     "prev": 92.8399,
-    "cnyinr": 13.8811,
+    "cnyinr": 13.8334,
     "source": "open.er-api.com",
-    "as_of": "Fri, 11 Dec 2026",
+    "as_of": "Sat, 12 Dec 2026",
     "stale": false
   },
   "nifty_auto": {
