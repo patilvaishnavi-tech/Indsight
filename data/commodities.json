@@ -1,14 +1,14 @@
 {
-  "generated_at": "2026-12-17T15:45:52.082740+05:30",
+  "generated_at": "2026-12-17T22:17:04.710254+05:30",
   "generated_str": "17 Dec 2026",
   "metals": {
     "copper": {
       "name": "Copper",
       "unit": "$/t",
       "source": "COMEX (HG=F) via Yahoo",
-      "today": 12037,
+      "today": 12059,
       "prev": 11552,
-      "change_pct": 4.2,
+      "change_pct": 4.39,
       "as_of": "17 Dec 2026",
       "stale": false
     },
@@ -16,9 +16,9 @@
       "name": "Aluminium",
       "unit": "$/t",
       "source": "COMEX Aluminium (ALI=F) via Yahoo",
-      "today": 2780,
+      "today": 2778,
       "prev": 2906,
-      "change_pct": -4.34,
+      "change_pct": -4.4,
       "as_of": "17 Dec 2026",
       "stale": false
     },
@@ -45,9 +45,9 @@
       "name": "Steel HRC",
       "unit": "$/t",
       "source": "COMEX HRC (HRC=F) via Yahoo",
-      "today": 1452,
+      "today": 1451,
       "prev": 1419,
-      "change_pct": 2.33,
+      "change_pct": 2.26,
       "as_of": "17 Dec 2026",
       "stale": false
     },
