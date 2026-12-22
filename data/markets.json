@@ -1,27 +1,27 @@
 {
-  "generated_at": "2026-12-22T01:23:08.565348+05:30",
+  "generated_at": "2026-12-22T16:07:01.818014+05:30",
   "generated_str": "22 Dec 2026",
   "fx": {
-    "usdinr": 92.5851,
+    "usdinr": 92.4967,
     "prev": 92.5851,
-    "cnyinr": 13.8014,
+    "cnyinr": 13.7807,
     "source": "open.er-api.com",
-    "as_of": "Mon, 21 Dec 2026",
+    "as_of": "Tue, 22 Dec 2026",
     "stale": false
   },
   "nifty_auto": {
-    "price": 28242.4,
-    "prev": 28906.65,
-    "change_pct": -2.3,
-    "as_of": "21 Dec 2026",
+    "price": 28111.3,
+    "prev": 28539.8,
+    "change_pct": -1.5,
+    "as_of": "22 Dec 2026",
     "source": "NSE via Yahoo Finance (EOD)",
     "stale": false
   },
   "nifty_energy": {
-    "price": 36309.1,
-    "prev": 36348.45,
+    "price": 36131.9,
+    "prev": 36170.15,
     "change_pct": -0.11,
-    "as_of": "21 Dec 2026",
+    "as_of": "22 Dec 2026",
     "source": "NSE via Yahoo Finance (EOD)",
     "stale": false
   }
