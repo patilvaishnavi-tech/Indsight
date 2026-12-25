@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-24T22:53:36.319445+05:30",
-  "generated_str": "24 Dec 2026",
+  "generated_at": "2026-12-25T16:25:49.532218+05:30",
+  "generated_str": "25 Dec 2026",
   "sections": {
     "anews": [
       {
@@ -56,18 +56,7 @@
     ],
     "lead": [],
     "inv": [],
-    "enews": [
-      {
-        "headline": "The changing colours of the solar market in India - ET EnergyWorld",
-        "summary": [
-          "The changing colours of the solar market in India - ET EnergyWorld"
-        ],
-        "source": "ET EnergyWorld",
-        "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxOXzlQaHpSWmw1U05BRkt5SFJtRG90NGlzcmdzUzRVdzVxc19PRTNQLTBreEVyYW1pSG1tOTNka2lfWVJmMEdIVS04TGZXcHJZTWZwMV9PSjVpM1U4ak9EX05kX2tWcUQ1RVhQa2x3ck4ySDRUSHk5UDBvMGtBUXB2YXZNM0FDTXJsYjFiT04yc2xnSkhzZ196M2gteU1Cb1F1T3BrVk96NFdpNm9rcDJMamZSdEdHY0NIb3fSAb8BQVVfeXFMTXU5VHNhWGZMQURwb1YzZm4tVzBlT1JmZ1hQeEd0cWkzQ3VDM2otXzVaRUFtNjF0V1BjTFRqejdLdGpmNWZxZldFY1JYQnQ2eXlGX1FjVlRsV241MW94OFBKcEUzXzBBZ1l2NlN2blZlSEhkSVB2OHFta1daSlJLNWFjcldSOUlnMnQ2YlVVbnpnMmdyR29yaGxvdTBHbkY5RTVvX0RDN0Y1TUFZM0hOYTFuQkJPc1RPX1hTRzhxY28?oc=5",
-        "published": "11 Dec 2026",
-        "stale": false
-      }
-    ],
+    "enews": [],
     "sustain": [],
     "policy": [],
     "liionnews": [],
